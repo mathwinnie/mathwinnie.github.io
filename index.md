@@ -77,7 +77,7 @@ Beyond supervising graduate students, I also enjoy mentoring undergraduate stude
 - Bateman project:<br>
   [Higher Transcendental Functions, Vols. 1,2,3](http://authors.library.caltech.edu/43491/)<br>
   [Tables of Integral Transforms, Vols. 1,2](http://authors.library.caltech.edu/43489/)<br>
-- My graduate student Peng-Cheng Hang (杭鹏程)'s [personal homepage](https://sites.google.com/view/p-hang/), which includes information about the *Workshop on Cute Mathematics* organized by him.
+- My graduate student Peng-Cheng Hang (杭鹏程)'s [personal homepage](https://math-roc.github.io), which includes information about the *Workshop on Cute Mathematics* organized by him.
 - [Notes On Elliptic Function Theory](https://greggkelly.com/index.html)
 - Proofs of selected entries in the [Table of Integrals, Series, and Products](https://www.mathtable.com/gr/), by Moll *et al*. See V.H. Moll's [personal homepage](https://math.tulane.edu/~vhm/pap-scientia.html).
 
