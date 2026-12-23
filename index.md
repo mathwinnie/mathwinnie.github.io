@@ -73,6 +73,7 @@ Beyond supervising graduate students, I also enjoy mentoring undergraduate stude
 
 - [NIST Digital Library of Mathematical Functions](https://dlmf.nist.gov/)
 - [The Mathematical Functions Site](https://functions.wolfram.com/)
+- [Integral Transforms and Special Functions](https://www.tandfonline.com/journals/gitr20), founded by [A.P. Prudnikov](https://www.tandfonline.com/doi/abs/10.1080/10652469908819211) in 1993, is one of my favorite journals. It publishes a wide range of short and medium-length papers on special functions, integral transforms, asymptotic analysis, and related topics.
 - [Bibliography of Elliptic Hypergeometric Functions](https://www.math.chalmers.se/~hjalmar/bibliography.html)
 - Bateman project:<br>
   [Higher Transcendental Functions, Vols. 1,2,3](http://authors.library.caltech.edu/43491/)<br>
