@@ -44,7 +44,7 @@ Beyond supervising graduate students, I also enjoy mentoring undergraduate stude
 #### Undergraduate Courses
 
 - Linear Algebra.<br>
-  *Teaching Period*: Spring 2019, Spring 2020, Spring 2026, <span style="color:#4682B4;"> Spring 2027 <\span>.
+  *Teaching Period*: Spring 2019, Spring 2020, Spring 2026, <span style="color:#4682B4;"> Spring 2027 </span>.
 - Calculus of One Variable B.<br>
   *Teaching Period*: Fall 2019.
 - Mathematics I.<br>
@@ -61,7 +61,7 @@ Beyond supervising graduate students, I also enjoy mentoring undergraduate stude
 #### Graduate Course
 
 - Functional Differential Equations.<br>
-  *Teaching Period*: Spring 2019, Spring 2020, Spring 2021, Spring 2022, Spring 2023, Spring 2024, Spring 2025, Spring 2026, <span style="color:#4682B4;"> Spring 2027 <\span>.
+  *Teaching Period*: Spring 2019, Spring 2020, Spring 2021, Spring 2022, Spring 2023, Spring 2024, Spring 2025, Spring 2026, <span style="color:#4682B4;"> Spring 2027 </span>.
 
 #### CMC
 
