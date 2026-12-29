@@ -37,9 +37,7 @@ I, too, place my bets on **Special Functions**, confident that they will remain 
 
 ## Teaching
 
-I primarily teach undergraduate and graduate courses in *Analysis* at Donghua University. I am also responsible for training students for the *Chinese Mathematics Competitions for College Students* (CMC).
-
-Beyond supervising graduate students, I also enjoy mentoring undergraduate students interested in mathematical research and guiding them in writing short mathematical essays.
+I primarily teach undergraduate and graduate courses in *Analysis* at Donghua University. I am also responsible for training students for the *Chinese Mathematics Competitions for College Students* (CMC). Beyond supervising graduate students, I also enjoy mentoring undergraduate students interested in mathematical research and guiding them in writing short mathematical essays.
 
 #### Undergraduate Courses
 
